@@ -1,0 +1,25 @@
+{
+  "name": "WRLuna UI Beta",
+  "short_name": "WRLuna",
+  "lang": "zh-Hant",
+  "id": "/WRluna/",
+  "scope": "/WRluna/",
+  "start_url": "/WRluna/",
+  "display": "standalone",
+  "theme_color": "#0a111d",
+  "background_color": "#0a111d",
+  "icons": [
+    {
+      "src": "luna-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "luna-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
